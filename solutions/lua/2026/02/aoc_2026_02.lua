@@ -69,13 +69,4 @@ function GenerateWaypoints(input)
 	return waypoints
 end
 
-function PrettyPrint(table)
-	local s = "{\n"
-	for key, value in pairs(table) do
-		s = s .. string.format("  %s: %s,\n", key, value)
-	end
-	s = s .. "}"
-	return s
-end
-
 fireplace.v1_run(solve_pt1, solve_pt2)

@@ -9,13 +9,13 @@
 ## SERVICE STARS
 
 
-### 2026 (2/25)
+### 2026 (3/25)
 
 <table>
   <tr>
     <td>🌙🌙</td>
     <td>🌙🌙</td>
-    <td>☐ ☐</td>
+    <td>🌙🌙</td>
     <td>☐ ☐</td>
     <td>☐ ☐</td>
     <td>☐ ☐</td>
@@ -23,7 +23,7 @@
   <tr>
     <td>⭐⭐</td>
     <td>⭐⭐</td>
-    <td>☆ ☆</td>
+    <td>⭐⭐</td>
     <td>☆ ☆</td>
     <td>☆ ☆</td>
     <td>☆ ☆</td>
