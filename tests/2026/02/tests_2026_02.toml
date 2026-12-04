@@ -1,0 +1,44 @@
+#################################
+#     Advent of Code Tests      #
+#         Year: 2026            #
+#           Day: 02             #
+#################################
+[test.test_01]
+part = 1
+input = "obbvb"
+answer = 16
+
+[test.test_02]
+part = 1
+input = "roygbv"
+answer = 11
+
+[test.test_03]
+part = 1
+input = "vbgyor"
+answer = 30
+
+[test.test_04]
+part = 1
+input = "vvvvvv"
+answer = 35
+
+[test.test_05]
+part = 2
+input = "rybryb"
+answer = 32
+
+[test.test_06]
+part = 2
+input = "vrvbvg"
+answer = 33
+
+[test.test_07]
+part = 2
+input = "groovyyoyo"
+answer = 55
+
+[test.test_08]
+part = 2
+input = "roygbvroygbvroygbv"
+answer = 103
