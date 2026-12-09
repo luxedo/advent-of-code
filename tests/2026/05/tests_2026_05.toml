@@ -1,0 +1,14 @@
+#################################
+#     Advent of Code Tests      #
+#         Year: 2026            #
+#           Day: 05             #
+#################################
+[test.test_01]
+part = 1
+input = "[9] [*9] [/2] [1->9] [oct] [bksp]"
+answer = 4268
+
+[test.test_02]
+part = 2
+input = "[9] [*9] [/2] [1->9] [oct] [bksp]"
+answer = 35332647
