@@ -1,0 +1,18 @@
+#################################
+#     Advent of Code Tests      #
+#         Year: 2026            #
+#           Day: 08             #
+#################################
+[test.test_01]
+part = 1
+input = """Seed: abcde
+Password start: 60
+Password length: 8"""
+answer = "dceacbed"
+
+[test.test_02]
+part = 2
+input = """Seed: abcde
+Password start: 60
+Password length: 8"""
+answer = "edebcaac"
